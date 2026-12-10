@@ -1,0 +1,22 @@
+services:
+  snapp-eta:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: snapp-eta-mlops:latest
+    working_dir: /app
+    environment:
+      PYTHONPATH: /app/src
+      PYTHONUNBUFFERED: "1"
+    command:
+      - python
+      - -m
+      - snapp_eta.train
+      - --config
+      - configs/config.yaml
+    volumes:
+      - ./configs:/app/configs:ro
+      - ./data:/app/data:ro
+      - ./models:/app/models
+      - ./reports:/app/reports
+      - ./predictions:/app/predictions
