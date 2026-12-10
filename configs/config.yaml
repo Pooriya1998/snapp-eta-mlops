@@ -1,0 +1,39 @@
+
+# Every setting of the driver-ETA pipeline.
+seed: 42
+
+data:
+  train_path: data/rides_sample.csv
+  target: eta_minutes
+  max_target_minutes: 60
+  test_size: 0.2
+
+features:
+  distance_clip_km: [0.1, 30.0]
+  speed_fill_kmh: 24.0
+  speed_clip_kmh: [5.0, 80.0]
+  traffic_fill: 0.45
+  rush_hours: [7, 8, 9, 17, 18, 19, 20]
+  known_areas:
+    - jannat_abad
+    - navvab
+    - piroozi
+    - saadat_abad
+    - tajrish
+    - tehranpars
+    - vanak
+    - yousef_abad
+  known_services:
+    - bike
+    - eco
+    - plus
+
+model:
+  n_estimators: 300
+  learning_rate: 0.05
+  max_depth: 3
+  subsample: 0.8
+
+artifacts:
+  model_path: models/eta_model.joblib
+  metrics_path: reports/metrics.json

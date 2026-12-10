@@ -1,0 +1,13 @@
+ride_id,requested_at,pickup_area,service_type,driver_distance_km,driver_speed_kmh,traffic_level,is_raining
+SN0090001,2024-11-19 12:44,piroozi,eco,1.96,29.7,0.221,0
+SN0090002,2024-10-25 00:47,saadat_abad,plus,1.44,32.3,0.045,0
+SN0090003,2024-10-12 07:25,tehranpars,eco,1.58,21.0,0.423,0
+SN0090004,2024-11-12 06:58,yousef_abad,bike,0.87,36.8,0.435,0
+SN0090005,2024-11-10 07:57," Piroozi ",eco,1.35,25.0,0.510,0
+SN0090006,2024-10-22 17:46,Tehranpars,eco,2.55,26.9,0.504,0
+SN0090007,2024-09-23 20:02,Ekbatan,eco,2.00,17.0,0.422,0
+SN0090008,2024-11-06 19:01,navvab,bike,1.95,26.2,0.684,0
+SN0090009,2024-10-15 20:13,tehranpars,bike,1.39,0.0,0.413,0
+SN0090010,2024-10-15 00:40,saadat_abad,plus,1.57,,0.235,0
+SN0090011,2024-10-14 15:16,"vanak ",bike,1.12,30.9,0.376,0
+SN0090012,2024-10-03 21:35,saadat_abad,eco,2.94,26.9,0.258,0
